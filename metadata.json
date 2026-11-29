@@ -1,0 +1,6 @@
+{
+  "name": "BoloKhata",
+  "description": "Voice-first digital khata ledger, udhaar book, and instant bill maker for Indian businesses.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
